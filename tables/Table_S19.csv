@@ -1,0 +1,9 @@
+﻿Series,Sen’s slope per year (95% CI),Kendall τ,p,p (Holm),Lag-1 autocorrelation
+Green area (ha),−33.963 (−61.878 to 5.792),−0.418,0.087,0.607,0.47
+Urban and bare land (ha),35.644 (−18.137 to 69.739),0.382,0.119,0.717,0.43
+Mean land LST (°C),−0.027 (−0.633 to 0.824),−0.055,0.876,1.000,−0.27
+SUHI extent (% of land),0.224 (−0.177 to 0.716),0.345,0.161,0.806,−0.04
+Number of green patches,2.889 (−2.333 to 6.500),0.330,0.186,0.806,0.37
+Mean patch size (ha),−0.479 (−0.708 to −0.019),−0.527,0.029,0.234,0.56
+Median ΔLST (°C),0.052 (−0.139 to 0.155),0.055,0.876,1.000,0.04
+Annual TVoE (ha),0.040 (−0.059 to 0.176),0.164,0.533,1.000,0.04

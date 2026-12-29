@@ -1,0 +1,18 @@
+﻿Case,n,TVoE (ha),95% interval (ha),Slope below,Slope above
+"Main analysis, patch-year bootstrap",1156,1.09,0.45–1.73,1.21,0.66
+"Main analysis, 1-km block bootstrap",1156,1.09,0.45–2.91,1.21,0.66
+"Main analysis, 2-km block bootstrap",1156,1.09,0.45–2.73,1.21,0.66
+Minimum patch area 0.9 ha,633,1.98,0.90–5.68,0.30,0.75
+Minimum patch area 1.0 ha,551,1.22,1.08–4.80,−4.73,0.72
+Minimum patch area 2.0 ha,331,2.77,2.17–12.47,1.75,0.66
+Patches > 50 ha included,1181,1.09,0.54–6.50,1.35,0.53
+2015 excluded,1072,1.07,0.45–2.91,1.24,0.66
+ΔLST centered by year,1156,1.09,0.45–5.07,1.20,0.59
+"Repeat classification, same settings",1158,1.09,not computed,1.00,0.72
+LST averaged to 100 m,1128,1.05,not computed,1.27,0.69
+4-connected patches,1244,0.99,not computed,1.30,0.56
+Dynamic World confidence ≥ 0.60,1215,0.45 *,not computed,—,0.79
+Dynamic World confidence ≥ 0.70,1326,1.65,not computed,1.21,0.64
+Study-area buffer 1 km,747,0.58,not computed,3.80,0.48
+Study-area buffer 3 km,1879,0.45 *,not computed,—,0.81
+Dynamic World confidence ≥ 0.80,0,—,—,—,—

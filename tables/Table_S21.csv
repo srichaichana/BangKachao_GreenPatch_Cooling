@@ -1,0 +1,4 @@
+﻿Fate 2015→2025,Patches,Area in 2015 (ha),Mean Δz,Median Δz (IQR),"p (Wilcoxon, Δz = 0)"
+Persistent (> 80% still green),32,870.3,−0.07,−0.07 (−0.28 to 0.10),0.2539
+Shrunk (> 20% to 80%),35,117.5,0.25,0.22 (−0.06 to 0.50),0.0056
+Lost (≤ 20%),27,36.9,0.55,0.52 (0.23 to 0.99),< 0.001

@@ -1,0 +1,5 @@
+﻿Model,Variable,B (95% CI),p,R²,n
+ln(A) + year,ln(A),0.653 (0.531 to 0.776),< 0.001,0.237,1181
+ln(A) + shape index + NDVI + year,ln(A),0.920 (0.763 to 1.078),< 0.001,0.251,1181
+ln(A) + shape index + NDVI + year,Shape index,−0.334 (−0.473 to −0.195),< 0.001,0.251,1181
+ln(A) + shape index + NDVI + year,Patch NDVI,−2.835 (−6.709 to 1.040),0.152,0.251,1181

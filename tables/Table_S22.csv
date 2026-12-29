@@ -1,0 +1,10 @@
+﻿Thresholds,Fate,Patches,Area 2015 (ha),Mean Δz,Median Δz,p (Wilcoxon),p lost vs persistent
+"lost ≤ 10%, persistent > 90%",Persistent,26,58.5,−0.06,−0.04,0.483,
+"lost ≤ 10%, persistent > 90%",Shrunk,46,933.0,0.22,0.21,0.005,
+"lost ≤ 10%, persistent > 90%",Lost,22,33.1,0.58,0.51,< 0.001,< 0.001
+"lost ≤ 20%, persistent > 80%",Persistent,32,870.3,−0.07,−0.07,0.254,
+"lost ≤ 20%, persistent > 80%",Shrunk,35,117.5,0.25,0.22,0.006,
+"lost ≤ 20%, persistent > 80%",Lost,27,36.9,0.55,0.52,< 0.001,< 0.001
+"lost ≤ 30%, persistent > 70%",Persistent,39,881.2,−0.10,−0.09,0.117,
+"lost ≤ 30%, persistent > 70%",Shrunk,24,78.6,0.31,0.34,< 0.001,
+"lost ≤ 30%, persistent > 70%",Lost,31,64.8,0.56,0.52,< 0.001,< 0.001

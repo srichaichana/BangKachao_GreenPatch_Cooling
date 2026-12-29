@@ -1,0 +1,4 @@
+﻿Ring width (m),Profiles,"Cooling distance median (IQR), m",PCI median (°C),Cooling gradient median (°C per 100 m),Censored at 600 m (%)
+30,972,240 (153–357),2.24,0.93,1.0
+60,972,279 (180–449),2.20,0.81,6.6
+90,972,323 (162–537),2.23,0.71,10.4
